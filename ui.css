@@ -1,0 +1,13 @@
+
+.saga-video{
+width:260px;
+height:160px;
+border-radius:14px;
+object-fit:cover;
+box-shadow:0 0 30px rgba(255,209,102,.4);
+transition:.4s;
+}
+.saga-video:hover{
+transform:scale(1.05);
+box-shadow:0 0 45px rgba(255,209,102,.8);
+}
